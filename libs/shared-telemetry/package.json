@@ -14,13 +14,13 @@
     "./package.json": "./package.json"
   },
 "dependencies": {
-  "tslib": "^2.3.0",
-  "@opentelemetry/auto-instrumentations-node": "^0.79.0",
-  "@opentelemetry/exporter-trace-otlp-http": "^0.221.0",
+  "tslib": "^2.9.1",
+  "@opentelemetry/auto-instrumentations-node": "^0.83.1",
+  "@opentelemetry/exporter-trace-otlp-http": "^0.301.2",
   "@opentelemetry/core": "^2.10.0",
   "@opentelemetry/resources": "^2.10.0",
-  "@opentelemetry/sdk-node": "^0.221.0",
+  "@opentelemetry/sdk-node": "^0.301.2",
   "@opentelemetry/sdk-trace-base": "^2.10.0",
-  "@opentelemetry/semantic-conventions": "^1.43.0"
+  "@opentelemetry/semantic-conventions": "^1.45.0"
 }
 }
